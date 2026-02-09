@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cafetería DAW</title>
+</head>
+<body id="fondo">
+    <!-- Header: div o caja, representa los elementos principales que irán en la cabezera de nuestra pag web-->
+    <header class="header">
+        <h1 class="cabecera">Café DAW</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="#">Productos</a>
+            <a href="formulario.html">Contacto</a>
+        </nav>
+    </header>
+   
+    <!-- Insertamos el formulario de nuestra web-->
+    <h1 id="titulo">Formulario de solicitud de pedidio</h1>
+    <form action="raul.rodriguez@universidadeuropea.es" method="post" id="formulario">
+        <!-- Datos personales -->
+        <fieldset class="seccion">
+            <legend>Datos Personales</legend>
+            <label class="campo">
+                Nombre <input type="text" class="entrada">
+            </label>
+            <label class="campo">
+                Email <input type="email" class="entrada">
+            </label>
+           <label class="campo">
+                Contraseña <input type="password" class="entrada">
+            </label>
+        </fieldset>
+
+        <!-- Tipos de Café -->
+         <fieldset class="seccion">
+            <legend>Tipos de Café Disponibles</legend>
+            <label><input type="radio" name="cafe">Espresso</label>
+            <label><input type="radio" name="cafe">Latte</label>
+            <label><input type="radio" name="cafe">Capuccino</label>
+         </fieldset>
+
+        <!-- Otros Productos -->
+        <fieldset class="seccion">
+            <legend>Bollería de la Abuela</legend>
+            <label><input type="checkbox">Tarta de Manzana</label>
+            <label><input type="checkbox">Sobaos de la casa</label>
+            <label><input type="checkbox">Muffins de Chocolate</label>
+        </fieldset>
+
+        <!-- Comentarios a tener en cuenta -->
+        <fieldset class="seccion">
+            <legend>Comentarios a tener en cuenta</legend>
+            <textarea class="entrada" rows="4"></textarea>
+        </fieldset>
+
+        <!-- Botones -->
+            <div id="botones">
+                <button class="boton enviar" type="submit">Enviar</button>
+                <button class="boton borrar" type="reset">Reset</button>
+            </div>
+
+    </form>
+
+    <footer class="footer">
+        @1ºDAW Lenguaje de Marcas y Sistemas de Gestión 2026
+    </footer>
+</body>
+</html>
